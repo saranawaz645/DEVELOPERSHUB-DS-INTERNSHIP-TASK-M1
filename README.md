@@ -33,9 +33,8 @@ DevelopersHub-DS-Internship-Tasks/
 │  ├─ task1_figures/                      # saved charts (optional)
 │  ├─ task2_figures/                      # EDA + confusion matrix
 │  ├─ task3_figures/                      # EDA + feature importance
-├─ data/                                  # datasets (NOT pushed to GitHub)
+├─ data/                                  
 ├─ README.md
-└─ .gitignore
 
 
 ## Tech Stack
